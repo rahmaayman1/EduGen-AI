@@ -8,6 +8,9 @@ from app.core.exceptions import (
     EduGenError,
     FileTooLargeError,
     InvalidPDFError,
+    LLMNotConfiguredError,
+    LLMResponseError,
+    LLMUnavailableError,
     ScannedDocumentError,
 )
 from app.documents.router import router as documents_router
@@ -18,6 +21,9 @@ ERROR_STATUS_CODES: dict[type[EduGenError], int] = {
     InvalidPDFError: 422,
     ScannedDocumentError: 422,
     FileTooLargeError: 413,
+    LLMNotConfiguredError: 503,
+    LLMUnavailableError: 503,
+    LLMResponseError: 502,
 }
 
 # --- App creation ---
