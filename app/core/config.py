@@ -13,7 +13,7 @@ class Settings(BaseSettings):
     max_upload_size_mb: int = 10
     storage_dir: Path = Path("storage")
     gemini_api_key: str | None = None
-    llm_model: str = "gemini-2.5-flash"
+    llm_model: str = "gemini-3.5-flash-lite"
     llm_timeout_seconds: int = 60
 
     model_config = SettingsConfigDict(
